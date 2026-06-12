@@ -1,0 +1,22 @@
+{
+  "name": "qr-visitor-system",
+  "version": "1.0.0",
+  "description": "QR-based visitor form and admin dashboard system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node db/init.js",
+    "generate-qr": "node generate-qr.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "dotenv": "^16.4.5",
+    "express-session": "^1.18.0",
+    "bcryptjs": "^2.4.3",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.15.0",
+    "qrcode": "^1.5.3",
+    "body-parser": "^1.20.2"
+  }
+}
